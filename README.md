@@ -20,10 +20,7 @@ This project is designed as a **portfolio-grade MVP**:
 This is **not** a full production schedule parser for every PDF layout.
 It is an **MVP for text/table-based schedule PDFs**, especially exports that preserve table structure.
 
-For more reliable diagnostics in later versions, you should support:
-- Excel
-- CSV
-- XML / XER
+
 
 ## Project structure
 
@@ -168,15 +165,6 @@ The assistant will produce a report like:
   - Constraint Type
   - Original Duration
 
-## Next upgrades you should build later
-
-1. Excel / CSV support
-2. XML / XER support
-3. Source citations in the final report
-4. Streamlit UI
-5. PDF report export
-6. Time-phased earned value checks
-7. More complete DCMA-14 scoring
 
 ## Portfolio note
 
@@ -185,5 +173,3 @@ This project shows how to combine:
 - structured Python checks
 - RAG retrieval
 - LLM-generated explanation
-
-That combination is far stronger than a generic “chat with PDF” project.
